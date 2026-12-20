@@ -4,7 +4,6 @@ An n8n workflow that turns a BDM's discovery-call notes in GoHighLevel into a st
 
 ![n8n canvas](docs/canvas.png)
 
-**Status:** Live at Renegade Insurance. This repo has a sanitized copy of the workflow: credentials, IDs, webhook URLs and names are removed.
 
 ---
 
@@ -46,23 +45,7 @@ flowchart LR
 
 ## Outcome
 
-Leadership gets a structured summary in Teams within minutes of a call, and BDMs no longer write one by hand.
-
-**Impact:** [add your measured result here, for example summaries per week, or time saved per call. Delete this line if you don't have a number.]
-
-## Setup
-
-1. Import `workflow.json` into n8n.
-2. Add your own credentials for OpenAI, Microsoft Teams and Microsoft Excel in n8n.
-3. Point the GHL workflow's webhook action at the n8n webhook URL (POST).
-4. Set your Teams chat IDs and the BDM names in the Switch node.
-5. Set your GHL location ID in the contact-link code step.
-
-## Limitations and next steps
-
-- Quality depends on the BDM filling the CRM fields.
-- The table parser expects the model to return a markdown table. A failure alert would make it more robust.
-- Summaries are a convenience, not a decision: a human still reviews the call.
+Leadership gets a structured summary in Teams within minutes of a call.
 
 ## Tech
 
