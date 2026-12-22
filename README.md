@@ -45,6 +45,8 @@ flowchart LR
 
 ## Outcome
 
+![outcome](docs/canvas.png)
+
 Leadership gets a structured summary in Teams within minutes of a call.
 
 ## Tech
